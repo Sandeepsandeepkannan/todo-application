@@ -1,0 +1,16 @@
+.newdivbox{
+margin-left: 76px; padding-top: 10px;
+}
+.newhbox{
+    font-size: 25px; height: 35px; width: 510px; margin-top: 22px; border-radius: 20px;
+    color:rgb(164, 86, 99);background-color: pink; padding-top: 4px; padding-left: 8px;
+    border-color: rgb(16, 4, 4);border: 2px solid black;
+}
+
+.deletebox{height: 30px; width: 65px; background-color: white}
+
+.divbox{margin-left: 76px; padding-top: 10px; display: grid;grid-template-columns: auto auto;align-items: center;}
+
+.hbox{font-size: 25px; height: 35px; width: 510px; margin-top: 22px; border-radius: 20px;
+      color:rgb(164, 86, 99);background-color:white; padding-top: 4px; padding-left: 8px;border-color: rgb(16, 4, 4);
+      border: 2px solid black;}
